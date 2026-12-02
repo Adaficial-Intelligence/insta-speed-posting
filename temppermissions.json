@@ -1,0 +1,18 @@
+ { 
+    "permissions": {
+    "allow": [
+      "*",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:www.canva.dev)",
+      "WebSearch",
+      "WebFetch(domain:deepwiki.com)",
+      "WebFetch(domain:www.gamut.so)",
+      "Bash(python -m py_compile server.py make_zip.py)",
+      "mcp__canva__cancel-editing-transaction",
+      "Bash(python -c \"import mcp; print\\('mcp', mcp.__version__ if hasattr\\(mcp, '__version__'\\) else 'installed'\\)\")",
+      "Bash(cloudflared --version)",
+      "Bash(python -c \"import mcp; print\\('mcp OK'\\)\")"
+    ]
+  }
+}

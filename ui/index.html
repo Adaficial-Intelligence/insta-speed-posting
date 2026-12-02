@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Insta Speed Posting</title>
+  <link rel="stylesheet" href="ui/style.css">
+</head>
+<body>
+  <main>
+    <h1>Insta Speed Posting</h1>
+    <p class="sub">Add your HD images in order, type an optional caption per slide, then save.</p>
+
+    <section id="drop" class="drop">
+      <input type="file" id="fileInput" accept="image/*" multiple hidden>
+      <p>Drop images here or <button id="browse" type="button">browse</button></p>
+    </section>
+
+    <ul id="slides" class="slides"></ul>
+
+    <div class="actions">
+      <button id="save" type="button" disabled>Save slides</button>
+      <a id="download" class="download" href="/download/result.zip" hidden>Download result.zip</a>
+      <p id="status" class="status"></p>
+    </div>
+  </main>
+  <script src="ui/app.js"></script>
+</body>
+</html>

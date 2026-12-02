@@ -1,0 +1,5 @@
+flask>=3.0
+mcp>=2.0
+requests>=2.31
+upstash-redis>=0.40
+vercel_blob>=0.3

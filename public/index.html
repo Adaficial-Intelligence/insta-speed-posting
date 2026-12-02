@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Insta Speed Posting</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <div id="banner" class="banner" hidden>
+      <span>Canva isn't connected yet.</span>
+      <a id="connectBtn" href="/api/canva/connect">Connect Canva</a>
+    </div>
+
+    <h1>Insta Speed Posting</h1>
+    <p class="sub">Add your HD images in order, type an optional caption per slide, then run. Each slide is dropped onto your Canva template and exported as a PNG.</p>
+
+    <section id="drop" class="drop">
+      <input type="file" id="fileInput" accept="image/*" multiple hidden>
+      <p>Drop images here or <button id="browse" type="button">browse</button></p>
+    </section>
+
+    <ul id="slides" class="slides"></ul>
+
+    <div class="actions">
+      <button id="run" type="button" disabled>Create posts</button>
+      <p id="status" class="status"></p>
+    </div>
+
+    <section id="progress" class="panel" hidden>
+      <h2 id="progressTitle">Working…</h2>
+      <ul id="chips" class="chips"></ul>
+      <div id="zcheck" class="zcheck" hidden>
+        <p>Here's the first captioned slide. Does the layout look right?</p>
+        <img id="zcheckImg" alt="preview">
+        <div class="zcheck-actions">
+          <button id="approve" type="button" class="primary">Looks good — continue</button>
+          <button id="abort" type="button" class="danger">Abort</button>
+        </div>
+      </div>
+      <div id="result" class="result" hidden>
+        <p>All done!</p>
+        <div class="result-links" id="resultLinks"></div>
+        <a id="download" class="download" href="#" target="_blank" rel="noopener">Download result.zip</a>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

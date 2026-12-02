@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+slides/
+output/
+canva_oauth.json
+**.exe
+.env
+.vercel/
